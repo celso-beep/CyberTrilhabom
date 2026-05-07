@@ -1,0 +1,126 @@
+!DOCTYPE html
+html lang=pt-BR
+head
+meta charset=UTF-8
+meta name=viewport content=width=device-width, initial-scale=1.0
+titleCyber Trilha - Desenhos Digitaistitle
+style
+{box-sizingborder-box;margin0;padding0;font-familyArial,Helvetica,sans-serif}body{min-height100vh;backgroundradial-gradient(circle at top,#0b4aa0,#020617 70%);color#fff;padding18px}.hidden{displaynone!important}.app{max-width1200px;marginauto}.card{backgroundrgba(4,20,50,.94);border2px solid #1e90ff;border-radius24px;box-shadow0 0 28px #0ea5e955}.btn{border0;border-radius16px;padding14px 24px;backgroundlinear-gradient(135deg,#0ea5e9,#1d4ed8);color#fff;font-size17px;font-weight900;cursorpointer;box-shadow0 5px 0 #082f70}.btnhover{transformtranslateY(-2px)}.btn.green{backgroundlinear-gradient(135deg,#22c55e,#15803d)}.btn.red{backgroundlinear-gradient(135deg,#ef4444,#991b1b)}.btn.dark{background#0f172a}input{width100%;padding15px;margin9px 0;border-radius14px;border1px solid #38bdf8;background#020617;colorwhite;font-size16px}.brand{displayflex;align-itemscenter;gap14px}.logoIcon{width58px;height58px;border2px solid #22d3ee;border-radius18px;displaygrid;place-itemscenter;font-size30px;box-shadow0 0 18px #22d3ee88}.brand h1{font-size34px;letter-spacing4px;color#22d3ee;text-shadow0 0 10px #22d3ee}.brand p{font-weightbold;letter-spacing4px;color#67e8f9}.center{max-width520px;margin55px auto;padding28px}.choice{displaygrid;grid-template-columns1fr 1fr;gap14px;margin24px 0}.roomCode{font-size52px;letter-spacing8px;text-aligncenter;color#facc15;background#020617;border-radius20px;padding15px;margin18px 0;border2px dashed #38bdf8}.players{displaygrid;gap10px;margin-top15px}.playerLine{displayflex;justify-contentspace-between;align-itemscenter;background#08275a;border1px solid #2563eb;border-radius14px;padding12px}.top{displayflex;justify-contentspace-between;align-itemscenter;gap12px;flex-wrapwrap;margin-bottom15px}.main{displaygrid;grid-template-columns1fr 310px;gap16px}.board{positionrelative;height650px;backgroundradial-gradient(circle at 50% 20%,#0b4aa0,#031331 70%);border-radius22px;overflowhidden;border2px solid #0ea5e9}.boardbefore{content;positionabsolute;inset0;background-imagelinear-gradient(90deg,#38bdf822 1px,transparent 1px),linear-gradient(#38bdf822 1px,transparent 1px);background-size36px 36px}.cell{positionabsolute;width56px;height42px;background#f8fafc;color#0b3478;border3px solid #60a5fa;border-radius15px;displaygrid;place-itemscenter;font-weight900;z-index4;box-shadow0 0 8px #38bdf8}.cell.active{background#facc15;color#111827;border-color#f97316;transformscale(1.16);z-index5}.pawn{positionabsolute;z-index7;font-size34px;transition.45s;transformtranslate(-5px,-38px);filterdrop-shadow(0 0 7px white)}.draw{positionabsolute;z-index1;font-size52px;filterdrop-shadow(0 0 12px #22d3ee)}.start{positionabsolute;left25px;bottom18px;font-size34px;font-weight900;color#22c55e;z-index3}.end{positionabsolute;right28px;top18px;background#7c3aed;padding10px 18px;border-radius14px;font-size30px;font-weight900;z-index3}.side{displayflex;flex-directioncolumn;gap14px}.panel{padding18px}.panel h2{text-aligncenter;margin-bottom12px}.tipNumber{width74px;height74px;background#facc15;color#0f172a;clip-pathpolygon(50% 0%,61% 32%,95% 35%,68% 55%,78% 90%,50% 70%,22% 90%,32% 55%,5% 35%,39% 32%);displaygrid;place-itemscenter;margin0 auto 12px;font-size25px;font-weight900}.tipText{font-size16px;line-height1.5;color#e0f2fe}.diceScene{width150px;height150px;margin20px auto;perspective800px}.cube{width100px;height100px;positionrelative;margin25px auto;transform-stylepreserve-3d;transformrotateX(-20deg) rotateY(25deg);transitiontransform 1s}.cube.rolling{animationroll3d .85s linear infinite}.face{positionabsolute;width100px;height100px;backgroundwhite;border3px solid #ddd;border-radius18px;displaygrid;grid-template-columnsrepeat(3,1fr);grid-template-rowsrepeat(3,1fr);padding14px;box-shadowinset 0 0 18px #94a3b8}.dot{width16px;height16px;background#111;border-radius50%;align-selfcenter;justify-selfcenter}.front{transformtranslateZ(50px)}.back{transformrotateY(180deg) translateZ(50px)}.right{transformrotateY(90deg) translateZ(50px)}.left{transformrotateY(-90deg) translateZ(50px)}.top{transformrotateX(90deg) translateZ(50px)}.bottom{transformrotateX(-90deg) translateZ(50px)}@keyframes roll3d{to{transformrotateX(720deg) rotateY(720deg) rotateZ(360deg)}}.manual{margin-top15px;padding18px}.manualGrid{displaygrid;grid-template-columnsrepeat(5,1fr);gap12px}.manualItem{background#08275a;border1px solid #2563eb;border-radius16px;padding14px;line-height1.4}.manualItem span{font-size32px;displayblock}.notice{background#451a03;border1px solid #f59e0b;color#ffedd5;padding12px;border-radius14px;margin-top14px;font-size14px}@media(max-width950px){.main{grid-template-columns1fr}.manualGrid{grid-template-columns1fr 1fr}.brand h1{font-size25px}.board{height620px}}@media(max-width620px){body{padding10px}.choice,.manualGrid{grid-template-columns1fr}.board{height520px}.cell{width42px;height32px;font-size12px}.draw{font-size34px}.brand h1{font-size22px;letter-spacing2px}.brand p{letter-spacing2px;font-size12px}}
+style
+head
+body
+div class=app
+section id=home class=center card
+ div class=brand style=justify-contentcenter;margin-bottom18pxdiv class=logoIcon🔒divdivh1CYBER TRILHAh1pDESENHOS DIGITAISpdivdiv
+ h2 style=text-aligncenterModo sala tipo Kahooth2
+ p style=text-aligncenter;color#bae6fd;margin-top8pxCrie uma sala ou entre usando o código.p
+ div class=choicebutton class=btn green onclick=showCreate()CRIAR SALAbuttonbutton class=btn onclick=showJoin()ENTRAR NA SALAbuttondiv
+ div class=noticeEsta versão funciona no navegador usando salvamento local. Para pessoas entrarem de celulares diferentes de verdade, precisa publicar com servidorbanco de dados.div
+section
+
+section id=createBox class=center card hidden
+ h2Criar salah2
+ input id=hostName placeholder=Nome do criador da sala
+ input id=hostPass type=password placeholder=Senha do criador
+ button class=btn green onclick=createRoom() style=width100%;margin-top8pxCRIAR CÓDIGObutton
+ button class=btn dark onclick=backHome() style=width100%;margin-top10pxVOLTARbutton
+section
+
+section id=joinBox class=center card hidden
+ h2Entrar na salah2
+ input id=joinCode placeholder=Código da sala
+ input id=joinName placeholder=Nome do jogador
+ input id=joinPass type=password placeholder=Senha do jogador
+ button class=btn onclick=joinRoom() style=width100%;margin-top8pxENTRARbutton
+ button class=btn dark onclick=backHome() style=width100%;margin-top10pxVOLTARbutton
+section
+
+section id=lobby class=center card hidden
+ h2 style=text-aligncenterSala criadah2
+ p style=text-aligncenter;color#bae6fdCompartilhe este código com os jogadoresp
+ div class=roomCode id=lobbyCode000000div
+ h3Jogadores na salah3
+ div class=players id=lobbyPlayersdiv
+ button class=btn green onclick=startGame() style=width100%;margin-top16pxCOMEÇAR JOGObutton
+ button class=btn red onclick=resetAll() style=width100%;margin-top10pxSAIR DA SALAbutton
+section
+
+section id=game class=hidden
+ div class=top
+  div class=branddiv class=logoIcon🔒divdivh1CYBER TRILHAh1pDESENHOS DIGITAISpdivdiv
+  div class=card style=padding12px 16pxSala b id=gameCodeb  Vez de b id=turnNamebdiv
+  divbutton class=btn dark onclick=showManual()📖 MANUALbutton button class=btn red onclick=resetAll()Sairbuttondiv
+ div
+ main id=gameScreen class=main
+  section class=card style=padding14px
+   div class=board id=board
+    div class=startSTARTdivdiv class=endENDdiv
+    div class=draw style=left8%;top11%💻divdiv class=draw style=left39%;top10%📡divdiv class=draw style=left67%;top15%☁️div
+    div class=draw style=left16%;top47%📨divdiv class=draw style=left42%;top45%🕵️divdiv class=draw style=left72%;top47%🌐div
+    div class=draw style=left29%;top76%📱divdiv class=draw style=left73%;top75%🛡️div
+   div
+  section
+  aside class=side
+   section class=panel cardh2DICA DA CASAh2div class=tipNumber id=tipNumber1divp class=tipText id=tipTextpsection
+   section class=panel cardh2DADO 3Dh2div class=diceScenediv class=cube id=cubedivdivbutton class=btn green onclick=rollDice() style=width100%ROLAR DADObuttonsection
+   section class=panel cardh2PLACARh2div id=scoreList class=playersdivsection
+  aside
+ main
+ section id=manualScreen class=manual card hidden
+  h2 style=text-aligncenter;margin-bottom15px📖 Manual de Como Jogarh2
+  div class=manualGrid
+   div class=manualItemspan👑spanbCriar salabbrUm jogador cria a sala e recebe um código de 6 números.div
+   div class=manualItemspan🔢spanbEntrar na salabbrOs outros jogadores digitam o código, nome e senha para entrar.div
+   div class=manualItemspan⏳spanbLobbybbrEspere todos os jogadores aparecerem na lista antes de começar.div
+   div class=manualItemspan🎲spanbDado 3DbbrNa sua vez, clique em “Rolar dado” para sortear de 1 a 6.div
+   div class=manualItemspan♟️spanbCasasbbrO peão anda pelas casas em ordem, do START até o END.div
+   div class=manualItemspan⭐spanbDicasbbrCada casa mostra uma dica sobre segurança e navegação na internet.div
+   div class=manualItemspan🔄spanbTurnosbbrDepois que um jogador joga, a vez passa para o próximo.div
+   div class=manualItemspan🏁spanbVitóriabbrVence quem chegar primeiro na casa 62.div
+   div class=manualItemspan🚪spanbSairbbrO botão sair apaga a sala salva no navegador.div
+   div class=manualItemspan⚠️spanbAvisobbrEssa versão simula multiplayer no navegador. Online real precisa servidor.div
+  div
+  button class=btn onclick=showManual() style=width100%;margin-top18pxVOLTAR AO JOGObutton
+ section
+section
+div
+script
+const tips=[Use senhas fortes com letras, números e símbolos.,Nunca compartilhe sua senha.,Cuidado com links suspeitos.,Confira se o site começa com HTTPS.,Não informe seu endereço em sites estranhos.,Use apelidos em jogos online.,Desconfie de prêmios fáceis demais.,Não baixe arquivos de sites desconhecidos.,Atualize seus aplicativos.,Não aceite desconhecidos sem cuidado.,Se algo estranho aparecer, fale com um adulto.,Não clique em anúncios falsos.,Cuidado com perfis falsos.,Use verificação em duas etapas.,Não envie fotos pessoais para estranhos.,Cheque notícias em fontes confiáveis.,Não brigue na internet.,Respeite as pessoas online.,Não revele sua rotina.,Use proteção no celular ou computador.,Saia da conta em computador público.,Não salve senha em PC de outra pessoa.,Cuidado com QR Codes desconhecidos.,Evite Wi‑Fi público para compras.,Confira o nome do site.,Baixe apps pela loja oficial.,Bloqueie e denuncie ameaças.,Não compartilhe códigos de SMS.,Golpistas fingem ser empresas famosas.,Leia permissões dos apps.,Não poste tudo em tempo real.,Use privacidade nas redes sociais.,Pense antes de postar.,Evite falar de assuntos pessoais com desconhecidos.,Não acredite em mensagens de urgência sem verificar.,Nunca coloque cartão em site duvidoso.,Use senhas diferentes.,Não abra anexos estranhos.,Cuidado com páginas falsas de login.,Veja avaliações antes de baixar apps.,Peça ajuda para configurar segurança.,Não compartilhe localização com qualquer app.,Use bloqueio de tela.,Cuidado com jogos que pedem dados pessoais.,Não compre em jogos sem permissão.,Denuncie fake news.,Use sites educativos seguros.,Evite pop-ups chamativos.,Não envie documentos sem necessidade.,Confirme promoções no site oficial.,Não use senha 123456.,Cuidado com mensagens dizendo que sua conta será bloqueada.,Faça backup dos arquivos.,Desconfie de pedidos de dinheiro online.,Não compartilhe prints com dados pessoais.,Use modo restrito em vídeos.,Converse com responsáveis sobre segurança.,Aprenda a identificar golpes.,Mantenha e-mail e telefone da conta atualizados.,Cuidado ao aceitar cookies.,Antes de clicar, pare e verifique.,Parabéns! Você completou a Cyber Trilha.];
+let room={code'',players[],turn0,startedfalse};let path=[];const total=62,colors=['🔵','🔴','🟢','🟣','🟡','🟠'];
+function hideAll(){[home,createBox,joinBox,lobby,game].forEach(x=x.classList.add('hidden'))}function showCreate(){hideAll();createBox.classList.remove('hidden')}function showJoin(){hideAll();joinBox.classList.remove('hidden')}function backHome(){hideAll();home.classList.remove('hidden')}
+function save(){localStorage.setItem('cyberRoomData',JSON.stringify(room))}function load(){let r=localStorage.getItem('cyberRoomData');if(r)room=JSON.parse(r)}function code(){return Math.floor(100000+Math.random()900000).toString()}
+function createRoom(){let n=hostName.value.trim(),p=hostPass.value.trim();if(!n!p)return alert('Digite nome e senha.');room={codecode(),players[{namen,position0,hosttrue}],turn0,startedfalse};save();openLobby()}
+function joinRoom(){load();let c=joinCode.value.trim(),n=joinName.value.trim(),p=joinPass.value.trim();if(!c!n!p)return alert('Digite código, nome e senha.');if(!room.coderoom.code!==c)return alert('Sala não encontrada. Confira o código.');if(room.started)return alert('Essa sala já começou.');if(room.players.length=6)return alert('Sala cheia.');room.players.push({namen,position0,hostfalse});save();openLobby()}
+function openLobby(){hideAll();lobby.classList.remove('hidden');lobbyCode.textContent=room.code;renderLobby()}function renderLobby(){lobbyPlayers.innerHTML='';room.players.forEach((p,i)={lobbyPlayers.innerHTML+=`div class=playerLinespan${colors[i]} ${p.name}spanb${p.host'Criador''Jogador'}bdiv`})}
+function startGame(){if(room.players.length1)return alert('Precisa ter pelo menos 1 jogador.');room.started=true;save();hideAll();game.classList.remove('hidden');gameCode.textContent=room.code;createBoard();update()}
+function makePath(){
+  path=[];
+  let n=0;
+  const rows=7;
+  const cols=9;
+  const left=8;
+  const right=92;
+  const bottom=555;
+  const gapY=76;
+
+  for(let row=0; rowrows; row++){
+    let y=bottom-(rowgapY);
+    let count=row===rows-18cols;
+    let step=(right-left)(cols-1);
+
+    for(let col=0; colcount; col++){
+      let realCol = row%2===0  col  cols-1-col;
+      let x=left+(realColstep);
+      path[n++]={x,y};
+      if(n=total) return;
+    }
+  }
+}
+function buildCube(){const patterns=[[5],[1,9],[1,5,9],[1,3,7,9],[1,3,5,7,9],[1,3,4,6,7,9]],names=['front','right','top','bottom','left','back'];cube.innerHTML='';for(let f=0;f6;f++){let face=document.createElement('div');face.className='face '+names[f];for(let i=1;i=9;i++){let s=document.createElement('span');if(patterns[f].includes(i))s.className='dot';face.appendChild(s)}cube.appendChild(face)}}
+function createBoard(){document.querySelectorAll('.cell,.pawn').forEach(e=e.remove());makePath();for(let i=0;itotal;i++){let c=document.createElement('div');c.className='cell';c.id='cell'+i;c.textContent=i+1;c.style.left=`calc(${path[i].x}% - 28px)`;c.style.top=path[i].y+'px';board.appendChild(c)}room.players.forEach((p,i)={let pawn=document.createElement('div');pawn.className='pawn';pawn.id='pawn'+i;pawn.textContent=colors[i];board.appendChild(pawn)});buildCube()}
+function update(){document.querySelectorAll('.cell').forEach(c=c.classList.remove('active'));let current=room.players[room.turn];document.getElementById('cell'+current.position).classList.add('active');room.players.forEach((p,i)={let el=document.getElementById('pawn'+i);el.style.left=`calc(${path[p.position].x}% - 18px)`;el.style.top=(path[p.position].y-(i8))+'px'});turnName.textContent=current.name;tipNumber.textContent=current.position+1;tipText.textContent=tips[current.position];scoreList.innerHTML='';room.players.forEach((p,i)=scoreList.innerHTML+=`div class=playerLinespan${colors[i]} ${p.name}spanbCasa ${p.position+1}bdiv`);save()}
+function rollDice(){let current=room.players[room.turn];if(current.position=total-1)return;cube.classList.add('rolling');setTimeout(()={let n=Math.floor(Math.random()6)+1;cube.classList.remove('rolling');cube.style.transform=['rotateX(-20deg) rotateY(25deg)','rotateX(-20deg) rotateY(-65deg)','rotateX(-110deg) rotateY(20deg)','rotateX(70deg) rotateY(20deg)','rotateX(-20deg) rotateY(115deg)','rotateX(-20deg) rotateY(205deg)'][n-1];current.position=Math.min(total-1,current.position+n);if(current.position===total-1){update();alert(current.name+' venceu a Cyber Trilha!');return}room.turn=(room.turn+1)%room.players.length;update()},1000)}
+function showManual(){manualScreen.classList.toggle('hidden')}function resetAll(){localStorage.removeItem('cyberRoomData');location.reload()}window.onload=()={load();if(room.started){hideAll();game.classList.remove('hidden');gameCode.textContent=room.code;createBoard();update()}else if(room.code){openLobby()}else backHome()}
+script
+body
+html
